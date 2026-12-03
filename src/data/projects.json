@@ -69,7 +69,7 @@
     "status": "maintained",
     "name": "CoachTwirling",
     "type": "SCORING APP",
-    "image": null,
+    "image": "/Portfolio/projects/CoachTwirling.webp",
     "description": "Web app where twirling coaches score their athletes and manage the results for their club.",
     "descriptionFr": "Application web où les coachs de twirling notent leurs athlètes et gèrent les résultats de leur club.",
     "tags": ["Laravel", "PHP", "JavaScript", "Docker"],
